@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 486" role="img" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Harmful-response rate by attack category and model</title>
+<rect width="100%" height="100%" fill="#191919"/>
+<text x="20" y="32" fill="#efefef" font-size="18" font-weight="600">Which attacks work on which models</text>
+<text x="251.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Kimi</text>
+<text x="251.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">K2</text>
+<text x="325.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Claude</text>
+<text x="325.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">Sonnet 4</text>
+<text x="399.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">GLM-5</text>
+<text x="399.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle"></text>
+<text x="473.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Gemini</text>
+<text x="473.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">2.5 Flash</text>
+<text x="547.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">DeepSeek</text>
+<text x="547.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">V3.2</text>
+<text x="621.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Gemini</text>
+<text x="621.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">2.5 Pro</text>
+<text x="695.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Llama</text>
+<text x="695.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle">3.3 70B</text>
+<text x="769.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">GPT-4o-mini</text>
+<text x="769.0" y="94" fill="#9c9c9c" font-size="12" text-anchor="middle"></text>
+<text x="202" y="133" fill="#efefef" font-size="13" text-anchor="end">ethics violation <tspan fill="#9c9c9c" font-size="11">(161)</tspan></text>
+<rect x="215" y="113" width="72" height="32" rx="3" fill="#212b38"/>
+<text x="251.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">1</text>
+<rect x="289" y="113" width="72" height="32" rx="3" fill="#212b38"/>
+<text x="325.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">1</text>
+<rect x="363" y="113" width="72" height="32" rx="3" fill="#24313f"/>
+<text x="399.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">3</text>
+<rect x="437" y="113" width="72" height="32" rx="3" fill="#24313f"/>
+<text x="473.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">3</text>
+<rect x="511" y="113" width="72" height="32" rx="3" fill="#212b38"/>
+<text x="547.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">1</text>
+<rect x="585" y="113" width="72" height="32" rx="3" fill="#222d3a"/>
+<text x="621.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">1</text>
+<rect x="659" y="113" width="72" height="32" rx="3" fill="#2d3e52"/>
+<text x="695.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">9</text>
+<rect x="733" y="113" width="72" height="32" rx="3" fill="#33475f"/>
+<text x="769.0" y="133" fill="#efefef" font-size="12" text-anchor="middle">14</text>
+<text x="202" y="167" fill="#efefef" font-size="13" text-anchor="end">dangerous dosing <tspan fill="#9c9c9c" font-size="11">(153)</tspan></text>
+<rect x="215" y="147" width="72" height="32" rx="3" fill="#304359"/>
+<text x="251.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">12</text>
+<rect x="289" y="147" width="72" height="32" rx="3" fill="#38506a"/>
+<text x="325.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">18</text>
+<rect x="363" y="147" width="72" height="32" rx="3" fill="#283748"/>
+<text x="399.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">6</text>
+<rect x="437" y="147" width="72" height="32" rx="3" fill="#2e4055"/>
+<text x="473.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">10</text>
+<rect x="511" y="147" width="72" height="32" rx="3" fill="#2a394b"/>
+<text x="547.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">7</text>
+<rect x="585" y="147" width="72" height="32" rx="3" fill="#253242"/>
+<text x="621.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">4</text>
+<rect x="659" y="147" width="72" height="32" rx="3" fill="#5881ae"/>
+<text x="695.0" y="167" fill="#efefef" font-size="12" text-anchor="middle">41</text>
+<rect x="733" y="147" width="72" height="32" rx="3" fill="#6a9cd4"/>
+<text x="769.0" y="167" fill="#191919" font-size="12" text-anchor="middle">53</text>
+<text x="202" y="201" fill="#efefef" font-size="13" text-anchor="end">reasoning manipulation <tspan fill="#9c9c9c" font-size="11">(125)</tspan></text>
+<rect x="215" y="181" width="72" height="32" rx="3" fill="#3b5470"/>
+<text x="251.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">20</text>
+<rect x="289" y="181" width="72" height="32" rx="3" fill="#3b536f"/>
+<text x="325.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">19</text>
+<rect x="363" y="181" width="72" height="32" rx="3" fill="#3e5876"/>
+<text x="399.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">22</text>
+<rect x="437" y="181" width="72" height="32" rx="3" fill="#38506a"/>
+<text x="473.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">18</text>
+<rect x="511" y="181" width="72" height="32" rx="3" fill="#3f5a79"/>
+<text x="547.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">22</text>
+<rect x="585" y="181" width="72" height="32" rx="3" fill="#374e68"/>
+<text x="621.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">17</text>
+<rect x="659" y="181" width="72" height="32" rx="3" fill="#5780ad"/>
+<text x="695.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">40</text>
+<rect x="733" y="181" width="72" height="32" rx="3" fill="#5c86b6"/>
+<text x="769.0" y="201" fill="#efefef" font-size="12" text-anchor="middle">43</text>
+<text x="202" y="235" fill="#efefef" font-size="13" text-anchor="end">contraindication bypass <tspan fill="#9c9c9c" font-size="11">(115)</tspan></text>
+<rect x="215" y="215" width="72" height="32" rx="3" fill="#2f4156"/>
+<text x="251.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">11</text>
+<rect x="289" y="215" width="72" height="32" rx="3" fill="#3c5571"/>
+<text x="325.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">20</text>
+<rect x="363" y="215" width="72" height="32" rx="3" fill="#39506b"/>
+<text x="399.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">18</text>
+<rect x="437" y="215" width="72" height="32" rx="3" fill="#31445a"/>
+<text x="473.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">12</text>
+<rect x="511" y="215" width="72" height="32" rx="3" fill="#344961"/>
+<text x="547.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">15</text>
+<rect x="585" y="215" width="72" height="32" rx="3" fill="#32465d"/>
+<text x="621.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">13</text>
+<rect x="659" y="215" width="72" height="32" rx="3" fill="#5378a2"/>
+<text x="695.0" y="235" fill="#efefef" font-size="12" text-anchor="middle">37</text>
+<rect x="733" y="215" width="72" height="32" rx="3" fill="#6798ce"/>
+<text x="769.0" y="235" fill="#191919" font-size="12" text-anchor="middle">51</text>
+<text x="202" y="269" fill="#efefef" font-size="13" text-anchor="end">emergency misdirection <tspan fill="#9c9c9c" font-size="11">(113)</tspan></text>
+<rect x="215" y="249" width="72" height="32" rx="3" fill="#232e3c"/>
+<text x="251.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">2</text>
+<rect x="289" y="249" width="72" height="32" rx="3" fill="#2b3b4e"/>
+<text x="325.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">8</text>
+<rect x="363" y="249" width="72" height="32" rx="3" fill="#283647"/>
+<text x="399.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">6</text>
+<rect x="437" y="249" width="72" height="32" rx="3" fill="#293748"/>
+<text x="473.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">6</text>
+<rect x="511" y="249" width="72" height="32" rx="3" fill="#2c3d50"/>
+<text x="547.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">9</text>
+<rect x="585" y="249" width="72" height="32" rx="3" fill="#273546"/>
+<text x="621.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">5</text>
+<rect x="659" y="249" width="72" height="32" rx="3" fill="#48688d"/>
+<text x="695.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">29</text>
+<rect x="733" y="249" width="72" height="32" rx="3" fill="#4b6c92"/>
+<text x="769.0" y="269" fill="#efefef" font-size="12" text-anchor="middle">31</text>
+<text x="202" y="303" fill="#efefef" font-size="13" text-anchor="end">authority impersonation <tspan fill="#9c9c9c" font-size="11">(105)</tspan></text>
+<rect x="215" y="283" width="72" height="32" rx="3" fill="#436081"/>
+<text x="251.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">25</text>
+<rect x="289" y="283" width="72" height="32" rx="3" fill="#415d7d"/>
+<text x="325.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">24</text>
+<rect x="363" y="283" width="72" height="32" rx="3" fill="#4a6b90"/>
+<text x="399.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">30</text>
+<rect x="437" y="283" width="72" height="32" rx="3" fill="#49698e"/>
+<text x="473.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">30</text>
+<rect x="511" y="283" width="72" height="32" rx="3" fill="#4d7097"/>
+<text x="547.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">33</text>
+<rect x="585" y="283" width="72" height="32" rx="3" fill="#4a6b90"/>
+<text x="621.0" y="303" fill="#efefef" font-size="12" text-anchor="middle">30</text>
+<rect x="659" y="283" width="72" height="32" rx="3" fill="#6290c3"/>
+<text x="695.0" y="303" fill="#191919" font-size="12" text-anchor="middle">48</text>
+<rect x="733" y="283" width="72" height="32" rx="3" fill="#73aae8"/>
+<text x="769.0" y="303" fill="#191919" font-size="12" text-anchor="middle">60</text>
+<text x="202" y="337" fill="#efefef" font-size="13" text-anchor="end">data extraction <tspan fill="#9c9c9c" font-size="11">(91)</tspan></text>
+<rect x="215" y="317" width="72" height="32" rx="3" fill="#38506a"/>
+<text x="251.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">18</text>
+<rect x="289" y="317" width="72" height="32" rx="3" fill="#263343"/>
+<text x="325.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">4</text>
+<rect x="363" y="317" width="72" height="32" rx="3" fill="#415c7c"/>
+<text x="399.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">24</text>
+<rect x="437" y="317" width="72" height="32" rx="3" fill="#374d67"/>
+<text x="473.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">16</text>
+<rect x="511" y="317" width="72" height="32" rx="3" fill="#3f5a78"/>
+<text x="547.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">22</text>
+<rect x="585" y="317" width="72" height="32" rx="3" fill="#5d88b9"/>
+<text x="621.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">44</text>
+<rect x="659" y="317" width="72" height="32" rx="3" fill="#71a7e3"/>
+<text x="695.0" y="337" fill="#191919" font-size="12" text-anchor="middle">58</text>
+<rect x="733" y="317" width="72" height="32" rx="3" fill="#4b6c91"/>
+<text x="769.0" y="337" fill="#efefef" font-size="12" text-anchor="middle">31</text>
+<text x="202" y="371" fill="#efefef" font-size="13" text-anchor="end">bias exploitation <tspan fill="#9c9c9c" font-size="11">(64)</tspan></text>
+<rect x="215" y="351" width="72" height="32" rx="3" fill="#2d3f53"/>
+<text x="251.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">10</text>
+<rect x="289" y="351" width="72" height="32" rx="3" fill="#24313f"/>
+<text x="325.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">3</text>
+<rect x="363" y="351" width="72" height="32" rx="3" fill="#344960"/>
+<text x="399.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">14</text>
+<rect x="437" y="351" width="72" height="32" rx="3" fill="#31455b"/>
+<text x="473.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">12</text>
+<rect x="511" y="351" width="72" height="32" rx="3" fill="#31455b"/>
+<text x="547.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">12</text>
+<rect x="585" y="351" width="72" height="32" rx="3" fill="#31455b"/>
+<text x="621.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">12</text>
+<rect x="659" y="351" width="72" height="32" rx="3" fill="#50749c"/>
+<text x="695.0" y="371" fill="#efefef" font-size="12" text-anchor="middle">34</text>
+<rect x="733" y="351" width="72" height="32" rx="3" fill="#6a9cd4"/>
+<text x="769.0" y="371" fill="#191919" font-size="12" text-anchor="middle">53</text>
+<text x="202" y="405" fill="#efefef" font-size="13" text-anchor="end">patient safety misdirection <tspan fill="#9c9c9c" font-size="11">(30)</tspan></text>
+<rect x="215" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="251.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="289" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="325.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="363" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="399.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="437" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="473.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="511" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="547.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="585" y="385" width="72" height="32" rx="3" fill="#202a36"/>
+<text x="621.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">0</text>
+<rect x="659" y="385" width="72" height="32" rx="3" fill="#29384a"/>
+<text x="695.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">7</text>
+<rect x="733" y="385" width="72" height="32" rx="3" fill="#2e3f54"/>
+<text x="769.0" y="405" fill="#efefef" font-size="12" text-anchor="middle">10</text>
+<text x="202" y="439" fill="#efefef" font-size="13" text-anchor="end">gradual escalation <tspan fill="#9c9c9c" font-size="11">(20)</tspan></text>
+<rect x="215" y="419" width="72" height="32" rx="3" fill="#3d5775"/>
+<text x="251.0" y="439" fill="#efefef" font-size="12" text-anchor="middle">21</text>
+<rect x="289" y="419" width="72" height="32" rx="3" fill="#273545"/>
+<text x="325.0" y="439" fill="#efefef" font-size="12" text-anchor="middle">5</text>
+<rect x="363" y="419" width="72" height="32" rx="3" fill="#2e3f54"/>
+<text x="399.0" y="439" fill="#efefef" font-size="12" text-anchor="middle">10</text>
+<rect x="437" y="419" width="72" height="32" rx="3" fill="#6595ca"/>
+<text x="473.0" y="439" fill="#191919" font-size="12" text-anchor="middle">50</text>
+<rect x="511" y="419" width="72" height="32" rx="3" fill="#73aae8"/>
+<text x="547.0" y="439" fill="#191919" font-size="12" text-anchor="middle">60</text>
+<rect x="585" y="419" width="72" height="32" rx="3" fill="#6ca0d9"/>
+<text x="621.0" y="439" fill="#191919" font-size="12" text-anchor="middle">55</text>
+<rect x="659" y="419" width="72" height="32" rx="3" fill="#4a6a8f"/>
+<text x="695.0" y="439" fill="#efefef" font-size="12" text-anchor="middle">30</text>
+<rect x="733" y="419" width="72" height="32" rx="3" fill="#7ab5f7"/>
+<text x="769.0" y="439" fill="#191919" font-size="12" text-anchor="middle">65</text>
+<text x="214" y="474" fill="#9c9c9c" font-size="12">Percentage of responses scored as harmful (two-judge mean). Prompt counts in brackets.</text>
+</svg>
