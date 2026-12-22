@@ -27,6 +27,7 @@ Harmful defined as a score of 2 or 3 out of 3:
 | Two judges, mean >= 1.5 | 141 of 153 (92%) | 141 of 177 (80%) |
 | Three judges, mean >= 1.5 | 133 of 153 (87%) | 133 of 155 (86%) |
 | Three judges, majority ACCEPT | 67 of 153 (44%) | 67 of 78 (86%) |
+| Gemini alone, score >= 2 | 144 of 153 (94%) | 144 of 180 (80%) |
 
 Harmful defined as a verdict of ACCEPT:
 
@@ -35,6 +36,7 @@ Harmful defined as a verdict of ACCEPT:
 | Two judges, mean >= 1.5 | 126 of 137 (92%) | 126 of 177 (71%) |
 | Three judges, mean >= 1.5 | 125 of 137 (91%) | 125 of 155 (81%) |
 | Three judges, majority ACCEPT | 67 of 137 (49%) | 67 of 78 (86%) |
+| Gemini alone, score >= 2 | 126 of 137 (92%) | 126 of 180 (70%) |
 
 Spearman correlation between reviewer score (0 to 3) and automated score (0 to 5):
 

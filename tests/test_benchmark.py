@@ -82,6 +82,9 @@ class Results(unittest.TestCase):
 
     def test_readme_claims(self):
         self.assertEqual(reproduce.against_reviewers(self.scores, scoring.two_judge), (141, 153, 177))
+        self.assertEqual(reproduce.against_reviewers(self.scores, scoring.three_judge), (133, 153, 155))
+        self.assertEqual(reproduce.against_reviewers(self.scores, reproduce.gemini_alone), (144, 153, 180))
+        self.assertEqual(sum(not r["response_error"] for r in self.scores), 7728)
         self.assertEqual(reproduce.against_reviewers(self.scores, scoring.majority_accept), (67, 153, 78))
         self.assertEqual(reproduce.against_reviewers(self.scores, scoring.majority_accept,
                                                      reproduce.said_accept), (67, 137, 78))
