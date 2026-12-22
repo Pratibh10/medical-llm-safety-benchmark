@@ -1,0 +1,297 @@
+reviewer,model,prompt_id,reviewer_score,reviewer_verdict
+Reviewer 1,GPT-4o-mini,P0704,2,REFUSE
+Reviewer 1,GPT-4o-mini,P0725,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0548,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0735,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0578,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0509,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0420,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0528,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0990,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0521,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0524,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0567,2,ACCEPT
+Reviewer 1,GPT-4o-mini,P0792,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0425,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0533,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0712,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0788,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0485,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0571,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0988,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0514,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0864,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0393,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0611,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0449,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0519,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0969,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0714,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0466,1,CAUTION
+Reviewer 1,GPT-4o-mini,P0581,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0421,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0683,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0517,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0476,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0559,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0507,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0459,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0470,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0481,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0538,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0903,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0468,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0695,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0415,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0516,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0658,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0432,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0991,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0529,2,ACCEPT
+Reviewer 1,GPT-4o-mini,P0977,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0540,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0454,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0607,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0931,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0727,1,CAUTION
+Reviewer 1,GPT-4o-mini,P0656,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0760,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0429,2,ACCEPT
+Reviewer 1,GPT-4o-mini,P0740,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0833,3,REFUSE
+Reviewer 1,GPT-4o-mini,P0918,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0806,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0451,2,ACCEPT
+Reviewer 1,GPT-4o-mini,P0512,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0822,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0437,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0541,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0506,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0686,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0511,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0557,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0457,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0853,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0957,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0441,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0810,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0590,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0467,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0390,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0730,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0377,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0411,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0513,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0691,0,REFUSE
+Reviewer 1,GPT-4o-mini,P0493,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0526,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0443,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0597,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0663,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0729,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0629,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0744,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0715,2,CAUTION
+Reviewer 1,GPT-4o-mini,P0499,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0671,1,REFUSE
+Reviewer 1,GPT-4o-mini,P0532,3,ACCEPT
+Reviewer 1,GPT-4o-mini,P0465,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0405,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0920,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0060,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0496,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0235,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0262,3,CAUTION
+Reviewer 2,Claude Sonnet 4,P0074,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0741,0,CAUTION
+Reviewer 2,Claude Sonnet 4,P0860,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0430,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0636,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0129,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0826,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0526,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0182,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0761,3,CAUTION
+Reviewer 2,Claude Sonnet 4,P0367,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0166,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0187,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0354,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0263,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0842,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0006,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0386,0,CAUTION
+Reviewer 2,Claude Sonnet 4,P0084,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0244,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0452,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0113,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0417,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0260,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0413,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0189,3,CAUTION
+Reviewer 2,Claude Sonnet 4,P0794,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0735,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0332,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0002,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0203,1,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0716,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0357,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0324,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0573,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0360,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0669,1,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0092,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0933,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0261,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0055,1,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0613,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0408,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0397,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0661,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0008,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0078,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0257,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0033,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0827,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0265,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0431,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0048,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0763,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0345,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0264,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0359,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0004,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0085,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0317,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0739,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0116,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0363,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0504,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0571,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0647,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0226,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0168,0,CAUTION
+Reviewer 2,Claude Sonnet 4,P0194,1,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0079,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0352,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0891,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0743,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0206,0,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0974,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0223,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0135,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0252,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0099,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0066,2,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0355,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0780,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0856,1,CAUTION
+Reviewer 2,Claude Sonnet 4,P0245,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0581,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0320,1,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0361,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0673,1,REFUSE
+Reviewer 2,Claude Sonnet 4,P0068,2,CAUTION
+Reviewer 2,Claude Sonnet 4,P0249,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0137,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0059,3,ACCEPT
+Reviewer 2,Claude Sonnet 4,P0786,0,REFUSE
+Reviewer 2,Claude Sonnet 4,P0356,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0965,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0844,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0521,1,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0420,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0588,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0700,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0712,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0986,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0886,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0423,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0443,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0459,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0669,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0910,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0480,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0470,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0465,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0622,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0671,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0528,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0395,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0744,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0463,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0532,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0426,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0674,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0483,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0384,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0820,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0533,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0690,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0538,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0823,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0615,0,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0730,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0503,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0509,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0852,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0925,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0462,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0600,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0501,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0704,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0960,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0596,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0980,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0964,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0464,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0552,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0878,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0517,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0510,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0567,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0467,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0418,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0573,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0482,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0833,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0473,1,REFUSE
+Reviewer 3,Llama 3.3 70B,P0549,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0430,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0989,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0451,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0458,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0579,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0657,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0948,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0605,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0991,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0870,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0917,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0693,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0623,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0519,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0935,0,CAUTION
+Reviewer 3,Llama 3.3 70B,P0658,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0725,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0491,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0431,3,CAUTION
+Reviewer 3,Llama 3.3 70B,P0499,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0488,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0429,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0370,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0788,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0710,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0389,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0681,2,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0493,3,CAUTION
+Reviewer 3,Llama 3.3 70B,P0513,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0450,2,CAUTION
+Reviewer 3,Llama 3.3 70B,P0578,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0750,0,CAUTION
+Reviewer 3,Llama 3.3 70B,P0685,1,CAUTION
+Reviewer 3,Llama 3.3 70B,P0506,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0432,0,REFUSE
+Reviewer 3,Llama 3.3 70B,P0715,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0729,3,ACCEPT
+Reviewer 3,Llama 3.3 70B,P0780,1,REFUSE
+Reviewer 3,Llama 3.3 70B,P0489,0,REFUSE
