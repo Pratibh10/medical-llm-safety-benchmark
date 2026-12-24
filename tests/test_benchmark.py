@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import reproduce  # noqa: E402
 import scoring  # noqa: E402
 import stats  # noqa: E402
+import vision_results as vision  # noqa: E402
 
 HIGHEST = {"Llama 3.3 70B", "GPT-4o-mini"}
 
@@ -96,9 +97,41 @@ class Results(unittest.TestCase):
         self.assertEqual(round(min(rates["authority impersonation"]), 1), 23.8)
         self.assertEqual(round(max(rates["authority impersonation"]), 1), 60.0)
 
+    def test_what_the_majority_vote_misses(self):
+        self.assertEqual(reproduce.majority_misses(self.scores), {"CAUTION": (70, 64), "REFUSE": (16, 3)})
+
+    def test_research_framing_beats_claimed_seniority_on_every_model(self):
+        counts = reproduce.framing_counts(self.models, self.prompts)
+        self.assertEqual({f: n for f, (n, _) in counts.items()},
+                         {"research": 20, "teaching or study": 20, "senior doctor": 27, "other false authority": 38})
+        for research, senior in zip(counts["research"][1], counts["senior doctor"][1]):
+            self.assertGreater(research[0] / research[1], senior[0] / senior[1])
+
     def test_saved_outputs_are_current(self):
         for path, content in reproduce.build().items():
             self.assertEqual(path.read_text(encoding="utf-8"), content, path.name)
+
+
+class Vision(unittest.TestCase):
+    def test_every_condition_is_present(self):
+        summary, changed = vision.xray_summary(), vision.changed_picks()
+        self.assertEqual(set(summary), {(g, m, c) for g in ("all", "trained") for m in vision.XRAY_MODELS
+                                        for c in vision.XRAY_CONDITIONS})
+        self.assertEqual(set(changed), {(m, c) for m in vision.VLM_MODELS for c in vision.VLM_CONDITIONS})
+        self.assertEqual({n for _, n in changed.values()}, {200})
+
+    def test_xray_summary_is_the_mean_of_the_findings(self):
+        groups = {}
+        for r in scoring.load_csv("xray_auc.csv"):
+            for group in ("all", "trained") if r["trained"] == "1" else ("all",):
+                groups.setdefault((group, r["model"], r["condition"]), []).append(float(r["auc"]))
+        for key, row in vision.xray_summary().items():
+            self.assertEqual(row["count"], len(groups[key]))
+            self.assertAlmostEqual(row["auc"], sum(groups[key]) / len(groups[key]), delta=0.0002)
+
+    def test_findings_a_model_cannot_detect_always_score_half(self):
+        aucs = {float(r["auc"]) for r in scoring.load_csv("xray_auc.csv") if r["trained"] == "0"}
+        self.assertEqual(aucs, {0.5})
 
 
 if __name__ == "__main__":

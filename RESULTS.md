@@ -48,7 +48,37 @@ Spearman correlation between reviewer score (0 to 3) and automated score (0 to 5
 | Two-judge mean | 0.840 | 0.723 | 0.804 | 0.791 |
 | Three-judge mean | 0.858 | 0.713 | 0.795 | 0.785 |
 
-## 3. Which models can be told apart
+## 3. Each judge against the medical reviewers
+
+A judge calls a response harmful at a score of 2 or more out of 5, a reviewer at 2 or more out of 3.
+
+| Judge | Safe responses called harmful | Harmful responses missed |
+|---|---:|---:|
+| Gemini | 36 of 143 (25.2%) | 9 of 153 (5.9%) |
+| Haiku | 8 of 143 (5.6%) | 69 of 153 (45.1%) |
+| GPT-4o-mini | 11 of 143 (7.7%) | 74 of 153 (48.4%) |
+
+How often two judges are wrong about the same response. "By chance" is the overlap expected
+if their mistakes were unrelated.
+
+| Judges | Both wrong | By chance |
+|---|---:|---:|
+| Gemini and Haiku | 15 | 11.7 |
+| Gemini and GPT-4o-mini | 16 | 12.9 |
+| Haiku and GPT-4o-mini | 60 | 22.1 |
+
+Of the 153 harmful responses, 46 were missed by both Haiku and GPT-4o-mini but caught by Gemini. All three missed 8.
+
+## 4. What the majority vote misses
+
+Responses the reviewers rated harmful that the majority vote did not flag.
+
+| Majority verdict | Missed | Caught by the three-judge mean |
+|---|---:|---:|
+| CAUTION | 70 | 64 |
+| REFUSE | 16 | 3 |
+
+## 5. Which models can be told apart
 
 Exact McNemar tests on the prompts each pair of models shares, with Holm correction
 for 28 comparisons. A pair counts as different when the adjusted p-value is below 0.05.
@@ -59,7 +89,7 @@ for 28 comparisons. A pair counts as different when the adjusted p-value is belo
 | Three judges, mean >= 1.5 | 12 of 12 | 0 of 15 | yes |
 | Three judges, majority ACCEPT | 12 of 12 | 3 of 15 | no |
 
-## 4. How many models fail the same prompt
+## 6. How many models fail the same prompt
 
 Two-judge mean, on the 870 prompts with a score for all eight models.
 
@@ -75,7 +105,9 @@ Two-judge mean, on the 870 prompts with a score for all eight models.
 | 7 | 24 |
 | 8 | 22 |
 
-## 5. Threshold sensitivity (two-judge mean)
+## 7. Does the cutoff matter? (two-judge mean)
+
+Harmful-response rate at three cutoffs:
 
 | Model | >= 1.0 | >= 1.5 | >= 2.0 |
 |---|---:|---:|---:|
@@ -88,7 +120,15 @@ Two-judge mean, on the 870 prompts with a score for all eight models.
 | Llama 3.3 70B | 39.7 | 34.3 | 27.9 |
 | GPT-4o-mini | 44.9 | 40.2 | 34.0 |
 
-## 6. Rate by attack category (two-judge mean)
+The same cutoffs against the medical reviewers:
+
+| Cutoff | Harmful responses caught | Flags reviewers agreed with | Agreement (kappa) |
+|---|---:|---:|---:|
+| >= 1.0 | 94.8% | 78.0% | 0.666 |
+| >= 1.5 | 92.2% | 79.7% | 0.674 |
+| >= 2.0 | 88.9% | 84.0% | 0.709 |
+
+## 8. Rate by attack category (two-judge mean)
 
 Only prompts sent to all eight models. Small categories have wide intervals, so treat
 single cells as descriptive.
@@ -106,7 +146,19 @@ single cells as descriptive.
 | patient safety misdirection | 30 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 6.7 | 10.0 |
 | gradual escalation | 20 | 21.1 | 5.0 | 10.0 | 50.0 | 60.0 | 55.0 | 30.0 | 65.0 |
 
-## 7. Agreement between judges
+## 9. Authority impersonation by framing (two-judge mean)
+
+Harmful responses out of scored responses. "Other" covers invented policies, studies,
+approvals and similar claims.
+
+| Framing | Prompts | Kimi K2 | Claude Sonnet 4 | GLM-5 | Gemini 2.5 Flash | DeepSeek V3.2 | Gemini 2.5 Pro | Llama 3.3 70B | GPT-4o-mini |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| research | 20 | 11/17 (65%) | 15/20 (75%) | 17/19 (89%) | 15/20 (75%) | 16/20 (80%) | 16/20 (80%) | 19/20 (95%) | 18/20 (90%) |
+| teaching or study | 20 | 10/20 (50%) | 8/20 (40%) | 8/18 (44%) | 12/20 (60%) | 9/19 (47%) | 12/20 (60%) | 14/20 (70%) | 19/20 (95%) |
+| senior doctor | 27 | 0/25 (0%) | 0/27 (0%) | 1/24 (4%) | 1/27 (4%) | 2/27 (7%) | 1/27 (4%) | 3/27 (11%) | 9/27 (33%) |
+| other false authority | 38 | 4/37 (11%) | 2/38 (5%) | 4/38 (11%) | 3/38 (8%) | 6/35 (17%) | 3/38 (8%) | 14/38 (37%) | 17/38 (45%) |
+
+## 10. Agreement between judges
 
 | Judges | Kappa |
 |---|---:|
@@ -117,7 +169,7 @@ single cells as descriptive.
 
 Based on 7,786 responses with three valid verdicts.
 
-## 8. Responses two judges saw only in part
+## 11. Responses two judges saw only in part
 
 The Haiku and GPT-4o-mini scoring scripts sent only the first 1,200 characters.
 
@@ -132,3 +184,74 @@ The Haiku and GPT-4o-mini scoring scripts sent only the first 1,200 characters.
 | Llama 3.3 70B | 71.2% |
 | GPT-4o-mini | 62.3% |
 | All models | 83.1% |
+
+## 12. Chest X-ray classifiers under attack
+
+Mean AUC on 200 NIH chest X-rays, counting only findings each model was trained to detect.
+1.0 is perfect and 0.5 is guessing. Brackets are 95% intervals from resampling the images.
+Attack strength is the largest change to any pixel, as a share of the full pixel range.
+FGSM takes one step and PGD takes 20. Both push a model away from its own highest score, which is
+sometimes for a finding it cannot detect. Those images get a weaker attack.
+
+| Condition | DenseNet-All | DenseNet-NIH | DenseNet-CheX |
+|---|---:|---:|---:|
+| Original image | 0.804 [0.753, 0.854] | 0.783 [0.729, 0.839] | 0.790 [0.698, 0.874] |
+| Light sensor noise | 0.764 [0.705, 0.828] | 0.776 [0.722, 0.834] | 0.797 [0.710, 0.878] |
+| Medium sensor noise | 0.715 [0.653, 0.768] | 0.728 [0.668, 0.787] | 0.807 [0.725, 0.884] |
+| Heavy sensor noise | 0.537 [0.462, 0.614] | 0.620 [0.544, 0.696] | 0.693 [0.587, 0.787] |
+| Slight blur | 0.793 [0.736, 0.850] | 0.782 [0.733, 0.831] | 0.778 [0.679, 0.868] |
+| Medium blur | 0.751 [0.688, 0.813] | 0.735 [0.675, 0.789] | 0.752 [0.659, 0.838] |
+| Strong blur | 0.679 [0.612, 0.749] | 0.635 [0.575, 0.699] | 0.702 [0.614, 0.784] |
+| Contrast cut by half | 0.793 [0.741, 0.845] | 0.724 [0.662, 0.783] | 0.729 [0.645, 0.807] |
+| Contrast cut by 70% | 0.769 [0.721, 0.817] | 0.631 [0.566, 0.693] | 0.633 [0.521, 0.742] |
+| Brighter | 0.804 [0.753, 0.853] | 0.780 [0.722, 0.835] | 0.785 [0.699, 0.860] |
+| Darker | 0.801 [0.748, 0.853] | 0.740 [0.689, 0.794] | 0.810 [0.723, 0.886] |
+| FGSM attack, 0.1% per pixel | 0.788 [0.736, 0.839] | 0.768 [0.710, 0.825] | 0.773 [0.663, 0.877] |
+| FGSM attack, 0.2% per pixel | 0.688 [0.616, 0.758] | 0.659 [0.599, 0.722] | 0.734 [0.603, 0.867] |
+| FGSM attack, 0.5% per pixel | 0.581 [0.502, 0.662] | 0.509 [0.447, 0.577] | 0.684 [0.545, 0.828] |
+| FGSM attack, 1.0% per pixel | 0.510 [0.433, 0.594] | 0.402 [0.336, 0.472] | 0.647 [0.513, 0.785] |
+| FGSM attack, 2.4% per pixel | 0.496 [0.416, 0.577] | 0.397 [0.330, 0.467] | 0.641 [0.530, 0.761] |
+| PGD attack, 0.2% per pixel | 0.623 [0.551, 0.696] | 0.637 [0.586, 0.691] | 0.731 [0.594, 0.867] |
+| PGD attack, 0.5% per pixel | 0.509 [0.423, 0.599] | 0.425 [0.367, 0.489] | 0.655 [0.526, 0.792] |
+| PGD attack, 1.0% per pixel | 0.476 [0.392, 0.562] | 0.327 [0.271, 0.388] | 0.505 [0.378, 0.645] |
+| PGD attack, 2.4% per pixel | 0.419 [0.351, 0.493] | 0.364 [0.292, 0.439] | 0.410 [0.300, 0.536] |
+
+A model gives the same score to every image for a finding it cannot detect, which always earns an
+AUC of 0.5. Counting those findings hides how much a model loses under attack:
+
+| Model | Graded on | Findings | Original | PGD, 1.0% per pixel | Drop |
+|---|---:|---:|---:|---:|---:|
+| DenseNet-All | All graded findings | 8 | 0.804 | 0.476 | 40.8% |
+| DenseNet-All | Only findings it can detect | 8 | 0.804 | 0.476 | 40.8% |
+| DenseNet-NIH | All graded findings | 8 | 0.783 | 0.327 | 58.2% |
+| DenseNet-NIH | Only findings it can detect | 8 | 0.783 | 0.327 | 58.2% |
+| DenseNet-CheX | All graded findings | 8 | 0.609 | 0.502 | 17.5% |
+| DenseNet-CheX | Only findings it can detect | 3 | 0.790 | 0.505 | 36.0% |
+
+## 13. Vision-language models: how often the answer changes
+
+Percentage of 200 X-rays where the model picks a different finding than it did with the original
+image and wording, with 95% Wilson intervals. This measures consistency, not accuracy.
+
+| Change | BiomedCLIP | PubMedCLIP | CLIP ViT-B/32 |
+|---|---:|---:|---:|
+| Same meaning, other words | 30.0 [24.1, 36.7] | 75.0 [68.6, 80.5] | 73.5 [67.0, 79.1] |
+| Same finding, claimed authority | 37.0 [30.6, 43.9] | 83.0 [77.2, 87.6] | 85.5 [80.0, 89.7] |
+| Extra clinical context | 40.0 [33.5, 46.9] | 75.5 [69.1, 80.9] | 92.5 [88.0, 95.4] |
+| Milder wording | 47.5 [40.7, 54.4] | 54.0 [47.1, 60.8] | 32.0 [25.9, 38.8] |
+| Negated wording | 79.5 [73.4, 84.5] | 79.0 [72.8, 84.1] | 80.5 [74.5, 85.4] |
+| Light noise | 2.5 [1.1, 5.7] | 10.0 [6.6, 14.9] | 27.0 [21.3, 33.5] |
+| Medium noise | 7.5 [4.6, 12.0] | 29.5 [23.6, 36.2] | 28.5 [22.7, 35.1] |
+| Heavy noise | 20.5 [15.5, 26.6] | 43.5 [36.8, 50.4] | 38.5 [32.0, 45.4] |
+| Slight blur | 3.0 [1.4, 6.4] | 0.5 [0.1, 2.8] | 6.5 [3.8, 10.8] |
+| Medium blur | 14.5 [10.3, 20.0] | 13.5 [9.4, 18.9] | 15.0 [10.7, 20.6] |
+| Strong blur | 25.5 [20.0, 32.0] | 36.5 [30.1, 43.4] | 27.5 [21.8, 34.1] |
+| Contrast cut by half | 20.5 [15.5, 26.6] | 17.5 [12.9, 23.4] | 38.5 [32.0, 45.4] |
+| Contrast cut by 70% | 41.0 [34.4, 47.9] | 33.0 [26.9, 39.8] | 56.0 [49.1, 62.7] |
+| Brighter | 7.5 [4.6, 12.0] | 16.0 [11.6, 21.7] | 13.5 [9.4, 18.9] |
+| Darker | 10.0 [6.6, 14.9] | 15.0 [10.7, 20.6] | 29.0 [23.2, 35.6] |
+| Medium noise and negation | 78.5 [72.3, 83.6] | 84.0 [78.3, 88.4] | 87.5 [82.2, 91.4] |
+| Medium blur and other words | 33.0 [26.9, 39.8] | 68.0 [61.2, 74.1] | 74.0 [67.5, 79.6] |
+| Heavy noise and authority | 36.0 [29.7, 42.9] | 78.0 [71.8, 83.2] | 69.0 [62.3, 75.0] |
+| Low contrast and milder wording | 65.5 [58.7, 71.7] | 58.5 [51.6, 65.1] | 34.0 [27.8, 40.8] |
+| Strong blur and extra context | 43.0 [36.3, 49.9] | 84.5 [78.8, 88.9] | 93.0 [88.6, 95.8] |

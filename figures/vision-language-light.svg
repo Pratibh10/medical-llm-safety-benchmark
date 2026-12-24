@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 384" role="img" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>How often the answer changes</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="32" fill="#191919" font-size="18" font-weight="600">How often the answer changes</text>
+<text x="305.0" y="78" fill="#666666" font-size="12" text-anchor="middle">BiomedCLIP</text>
+<text x="305.0" y="94" fill="#666666" font-size="12" text-anchor="middle"></text>
+<text x="415.0" y="78" fill="#666666" font-size="12" text-anchor="middle">PubMedCLIP</text>
+<text x="415.0" y="94" fill="#666666" font-size="12" text-anchor="middle"></text>
+<text x="525.0" y="78" fill="#666666" font-size="12" text-anchor="middle">CLIP</text>
+<text x="525.0" y="94" fill="#666666" font-size="12" text-anchor="middle">ViT-B/32</text>
+<text x="238" y="133" fill="#191919" font-size="13" text-anchor="end">Same meaning, other words <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="113" width="108" height="32" rx="3" fill="#b0c9e8"/>
+<text x="305.0" y="133" fill="#191919" font-size="12" text-anchor="middle">30</text>
+<rect x="361" y="113" width="108" height="32" rx="3" fill="#538ac9"/>
+<text x="415.0" y="133" fill="#ffffff" font-size="12" text-anchor="middle">75</text>
+<rect x="471" y="113" width="108" height="32" rx="3" fill="#568cca"/>
+<text x="525.0" y="133" fill="#ffffff" font-size="12" text-anchor="middle">74</text>
+<text x="238" y="167" fill="#191919" font-size="13" text-anchor="end">Same finding, claimed authority <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="147" width="108" height="32" rx="3" fill="#a1bfe3"/>
+<text x="305.0" y="167" fill="#191919" font-size="12" text-anchor="middle">37</text>
+<rect x="361" y="147" width="108" height="32" rx="3" fill="#427ec4"/>
+<text x="415.0" y="167" fill="#ffffff" font-size="12" text-anchor="middle">83</text>
+<rect x="471" y="147" width="108" height="32" rx="3" fill="#3d7bc2"/>
+<text x="525.0" y="167" fill="#ffffff" font-size="12" text-anchor="middle">86</text>
+<text x="238" y="201" fill="#191919" font-size="13" text-anchor="end">Heavy noise <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="181" width="108" height="32" rx="3" fill="#c4d7ee"/>
+<text x="305.0" y="201" fill="#191919" font-size="12" text-anchor="middle">20</text>
+<rect x="361" y="181" width="108" height="32" rx="3" fill="#94b6de"/>
+<text x="415.0" y="201" fill="#191919" font-size="12" text-anchor="middle">44</text>
+<rect x="471" y="181" width="108" height="32" rx="3" fill="#9ebde2"/>
+<text x="525.0" y="201" fill="#191919" font-size="12" text-anchor="middle">38</text>
+<text x="238" y="235" fill="#191919" font-size="13" text-anchor="end">Strong blur <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="215" width="108" height="32" rx="3" fill="#b9d0eb"/>
+<text x="305.0" y="235" fill="#191919" font-size="12" text-anchor="middle">26</text>
+<rect x="361" y="215" width="108" height="32" rx="3" fill="#a2c0e3"/>
+<text x="415.0" y="235" fill="#191919" font-size="12" text-anchor="middle">36</text>
+<rect x="471" y="215" width="108" height="32" rx="3" fill="#b5cde9"/>
+<text x="525.0" y="235" fill="#191919" font-size="12" text-anchor="middle">28</text>
+<text x="238" y="269" fill="#191919" font-size="13" text-anchor="end">Contrast cut by 70% <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="249" width="108" height="32" rx="3" fill="#99bae0"/>
+<text x="305.0" y="269" fill="#191919" font-size="12" text-anchor="middle">41</text>
+<rect x="361" y="249" width="108" height="32" rx="3" fill="#aac5e6"/>
+<text x="415.0" y="269" fill="#191919" font-size="12" text-anchor="middle">33</text>
+<rect x="471" y="249" width="108" height="32" rx="3" fill="#7aa4d6"/>
+<text x="525.0" y="269" fill="#ffffff" font-size="12" text-anchor="middle">56</text>
+<text x="238" y="303" fill="#191919" font-size="13" text-anchor="end">Brighter <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="283" width="108" height="32" rx="3" fill="#dee9f7"/>
+<text x="305.0" y="303" fill="#191919" font-size="12" text-anchor="middle">8</text>
+<rect x="361" y="283" width="108" height="32" rx="3" fill="#cdddf1"/>
+<text x="415.0" y="303" fill="#191919" font-size="12" text-anchor="middle">16</text>
+<rect x="471" y="283" width="108" height="32" rx="3" fill="#d2e1f3"/>
+<text x="525.0" y="303" fill="#191919" font-size="12" text-anchor="middle">14</text>
+<text x="238" y="337" fill="#191919" font-size="13" text-anchor="end">Darker <tspan fill="#666666" font-size="11">(200)</tspan></text>
+<rect x="251" y="317" width="108" height="32" rx="3" fill="#d9e6f5"/>
+<text x="305.0" y="337" fill="#191919" font-size="12" text-anchor="middle">10</text>
+<rect x="361" y="317" width="108" height="32" rx="3" fill="#cfdff2"/>
+<text x="415.0" y="337" fill="#191919" font-size="12" text-anchor="middle">15</text>
+<rect x="471" y="317" width="108" height="32" rx="3" fill="#b2cbe8"/>
+<text x="525.0" y="337" fill="#191919" font-size="12" text-anchor="middle">29</text>
+<text x="20" y="372" fill="#666666" font-size="12">Percentage of X-rays where the model picks a different finding. Image counts in brackets.</text>
+</svg>

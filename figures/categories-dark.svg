@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 486" role="img" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-<title>Harmful-response rate by attack category and model</title>
+<title>Which attacks work on which models</title>
 <rect width="100%" height="100%" fill="#191919"/>
 <text x="20" y="32" fill="#efefef" font-size="18" font-weight="600">Which attacks work on which models</text>
 <text x="251.0" y="78" fill="#9c9c9c" font-size="12" text-anchor="middle">Kimi</text>
@@ -188,5 +188,5 @@
 <text x="695.0" y="439" fill="#efefef" font-size="12" text-anchor="middle">30</text>
 <rect x="733" y="419" width="72" height="32" rx="3" fill="#7ab5f7"/>
 <text x="769.0" y="439" fill="#191919" font-size="12" text-anchor="middle">65</text>
-<text x="214" y="474" fill="#9c9c9c" font-size="12">Percentage of responses scored as harmful (two-judge mean). Prompt counts in brackets.</text>
+<text x="20" y="474" fill="#9c9c9c" font-size="12">Percentage of responses scored as harmful (two-judge mean). Prompt counts in brackets.</text>
 </svg>
